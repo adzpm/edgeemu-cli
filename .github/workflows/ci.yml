@@ -8,8 +8,11 @@ on:
 # Tool versions are pinned; actions are pinned to commit SHAs
 # (tags are mutable, SHAs are not).
 env:
-  TASK_VERSION: "3.54.0"
-  GOLANGCI_LINT_VERSION: "v2.15.0"
+  # Trivy 0.69.4-0.69.6 and trivy-action tags other than v0.35.0+ were compromised
+  # (GHSA-69fq-xp46-6x23); v0.77.0 and trivy-action v0.36.0 are post-incident releases.
+  TRIVY_VERSION: "v0.77.0"
+  TASK_VERSION: "3.55.0"
+  GOLANGCI_LINT_VERSION: "v2.16.0"
 
 permissions:
   contents: write # to push the coverage badge to the badges branch
@@ -54,3 +57,21 @@ jobs:
           git commit -q -m "coverage badge: ${PCT}%"
           # single-commit branch, force-pushed: no history buildup
           git push -qf origin badges
+
+  trivy:
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Trivy gate (fixable HIGH/CRITICAL vulnerabilities)
+        uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # v0.36.0
+        with:
+          version: ${{ env.TRIVY_VERSION }}
+          scan-type: fs
+          scan-ref: .
+          scanners: vuln
+          ignore-unfixed: true
+          severity: HIGH,CRITICAL
+          exit-code: "1"
