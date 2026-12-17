@@ -112,8 +112,4 @@ the command you ran and what it printed are enough.
 
 ---
 
-Part of [adzpm](https://adz.pm).
-
 <a href="https://adz.pm"><img src=".github/assets/footer.svg" alt="adzpm · adz.pm"></a>
-
-Small tools, made with care at adz.pm
