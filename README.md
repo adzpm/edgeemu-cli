@@ -81,7 +81,7 @@ with edgeemu.net or any console manufacturer. The full text:
 
 ## Documentation
 
-| | |
+| Page | What it covers |
 |---|---|
 | [Installation](docs/INSTALL.md) | Homebrew, the `.deb`, Go, prebuilt binaries, from source |
 | [Usage](docs/USAGE.md) | the three commands of everyday use, with their output |

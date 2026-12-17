@@ -11,7 +11,7 @@ Set Width 1200
 Set Height 520
 Set Padding 24
 Set TypingSpeed 45ms
-Set Theme "Builtin Light"
+Set Theme "Builtin Dark"
 
 Hide
 Type "go build -o /tmp/edgeemu-demo/edgeemu ./cmd/edgeemu && export PATH=/tmp/edgeemu-demo:$PATH && clear"
