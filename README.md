@@ -7,6 +7,7 @@
   </picture>
   <br>
   <a href="https://github.com/adzpm/edgeemu-cli/releases"><img src="https://img.shields.io/github/v/release/adzpm/edgeemu-cli?color=EEEEFB&amp;label=release&amp;labelColor=1A1AC8&amp;style=flat-square" alt="Latest release"></a>
+  <a href="docs"><img src="https://img.shields.io/badge/docs-read-EEEEFB?labelColor=1A1AC8&amp;style=flat-square" alt="Documentation"></a>
   <a href="https://github.com/adzpm/edgeemu-cli/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/adzpm/edgeemu-cli/ci.yml?label=ci&amp;labelColor=1A1AC8&amp;style=flat-square&amp;branch=main" alt="Build status"></a>
   <a href="LICENSE"><img src="https://img.shields.io/github/license/adzpm/edgeemu-cli?color=EEEEFB&amp;label=license&amp;labelColor=1A1AC8&amp;style=flat-square" alt="License"></a>
 </p>
