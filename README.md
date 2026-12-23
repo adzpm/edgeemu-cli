@@ -6,10 +6,12 @@
     <img src=".github/assets/banner-light.svg" width="830" alt="edgeemu-cli: ROM catalog search for the terminal">
   </picture>
   <br>
-  <a href="https://github.com/adzpm/edgeemu-cli/releases"><img src="https://img.shields.io/github/v/release/adzpm/edgeemu-cli?color=EEEEFB&amp;label=release&amp;labelColor=1A1AC8&amp;style=flat-square" alt="Latest release"></a>
-  <a href="docs"><img src="https://img.shields.io/badge/docs-read-EEEEFB?labelColor=1A1AC8&amp;style=flat-square" alt="Documentation"></a>
-  <a href="https://github.com/adzpm/edgeemu-cli/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/adzpm/edgeemu-cli/ci.yml?label=ci&amp;labelColor=1A1AC8&amp;style=flat-square&amp;branch=main" alt="Build status"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/adzpm/edgeemu-cli?color=EEEEFB&amp;label=license&amp;labelColor=1A1AC8&amp;style=flat-square" alt="License"></a>
+  <a href="https://github.com/topics/go"><img src="https://img.shields.io/badge/Go-0F766E?style=flat" alt="Go"></a>
+  <a href="https://github.com/topics/cli"><img src="https://img.shields.io/badge/CLI-0F766E?style=flat" alt="CLI"></a>
+  <a href="https://github.com/adzpm/edgeemu-cli/releases"><img src="https://img.shields.io/github/v/release/adzpm/edgeemu-cli?color=EEEEFB&amp;label=release&amp;labelColor=1A1AC8&amp;style=flat" alt="Latest release"></a>
+  <a href="docs"><img src="https://img.shields.io/badge/docs-1A1AC8?style=flat" alt="Documentation"></a>
+  <a href="https://github.com/adzpm/edgeemu-cli/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/adzpm/edgeemu-cli/ci.yml?label=ci&amp;labelColor=1A1AC8&amp;style=flat&amp;branch=main" alt="Build status"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/adzpm/edgeemu-cli?color=EEEEFB&amp;label=license&amp;labelColor=1A1AC8&amp;style=flat" alt="License"></a>
 </p>
 
 A command-line search for the ROM catalog of [edgeemu.net](https://edgeemu.net).
@@ -112,4 +114,4 @@ the command you ran and what it printed are enough.
 
 ---
 
-<a href="https://adz.pm"><img src=".github/assets/footer.svg" alt="adzpm · adz.pm"></a>
+[adz.pm](https://adz.pm)
