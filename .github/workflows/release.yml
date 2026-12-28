@@ -13,7 +13,7 @@ env:
   TRIVY_VERSION: "v0.77.0"
   TASK_VERSION: "3.55.0"
   GOLANGCI_LINT_VERSION: "v2.16.0"
-  GORELEASER_VERSION: "v2.20.6"
+  GORELEASER_VERSION: "v2.20.7"
 
 permissions:
   contents: write
